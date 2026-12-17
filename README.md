@@ -2,6 +2,6 @@
 
 philomath, builder. prev ai eng @aws, swe+robotics @apple. cs+math
 
-just want to build stuff
+just want to create
 
 [israelogbonna.com](https://www.israelogbonna.com)
